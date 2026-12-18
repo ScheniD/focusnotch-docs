@@ -22,7 +22,6 @@ FocusNotch is a native SwiftUI/AppKit macOS utility that turns the MacBook notch
 1. Download the signed & notarized `FocusNotch-3.0.0-AppleSilicon.dmg` from [focusnotch.dev](https://focusnotch.dev) or the [Releases](https://github.com/ScheniD/focusnotch-docs/releases) tab.
 2. Open the DMG and drag **FocusNotch** into **Applications**.
 3. Launch **FocusNotch** — the interactive Welcome Guide introduces the notch hover trigger, customizable shortcuts, and optional macOS permissions.
-4. **Language:** Defaults to **English**, with instant live switching to **German** inside **Settings (`⌘,`) → General**.
 
 ---
 
