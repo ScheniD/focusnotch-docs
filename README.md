@@ -55,12 +55,12 @@ Read the full outbound network inventory in [PRIVACY.md](./PRIVACY.md).
 
 ---
 
-## Pro License Activation (Polar.sh)
+## Pro License Activation
 
-- FocusNotch Free is free forever (no trial wall, no account required).
-- **FocusNotch Pro** is a one-time purchase via [Polar.sh](https://focusnotch.dev/#pricing) (valid on up to **3 Macs**, includes all v3.x updates).
+- FocusNotch Free is free forever (no trial wall, no account required) and includes multi-monitor support, Hidden Bar, OCR Shot, Caffeine, Study Mode, Audio Controls, and Pomodoro.
+- **FocusNotch Pro** is a one-time purchase at [focusnotch.dev/#pricing](https://focusnotch.dev/#pricing) (valid on up to **3 Macs**, includes all v3.x updates).
 - To activate: open **Settings (`⌘,`) → Pro License**, paste your `FN-…` key, and click **Activate**.
-- Your license is stored device-locally in your macOS Keychain and works offline. Moving to a new Mac? Click **Deactivate This Mac** in Settings to free up the activation slot immediately.
+- Once activated, your license is stored device-locally in your macOS Keychain and works offline. Moving to a new Mac? Click **Deactivate This Mac** in Settings to free up the activation slot immediately.
 
 ---
 
