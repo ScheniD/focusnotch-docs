@@ -15,7 +15,7 @@ All optional outbound requests use a **cookie-less, cache-less ephemeral HTTPS s
 | :--- | :--- | :--- | :--- |
 | `https://api.polar.sh/v1/customer-portal/license-keys/*` | Only when activating, deactivating, or during a silent 7-day offline-safe check of a Pro key | License key, public `organization_id`, Mac label | Pro license activation & refund revocation check (never locks out when offline) |
 | `https://i.ytimg.com` / `https://www.youtube.com/watch?v=<id>` | Only when YouTube plays in your browser | Validated 11-char video ID only | Display video thumbnail & duration in the Audio tab |
-| `https://itunes.apple.com/search` & `*.mzstatic.com` | Only when a local player provides no embedded cover art | Cleaned track/artist lookup | Display album cover art in the Audio tab |
+| `https://itunes.apple.com/search`, `*.mzstatic.com`, `i.scdn.co` | Only when displaying album cover art for Spotify / local players | Public track/cover URL lookup | Display album cover art in the Audio tab |
 
 ## License Keychain Storage
 Activated Pro licenses are stored in the local macOS Keychain using `kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly` (never synced via iCloud Keychain).
