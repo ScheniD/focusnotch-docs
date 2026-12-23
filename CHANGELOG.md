@@ -2,6 +2,12 @@
 
 Notable releases of **FocusNotch** for macOS (Apple Silicon, macOS 14+).
 
+## [3.0.1] - 2026-12-23
+### Fixed
+- **Hidden Bar (Multi-Monitor & macOS 27):** Replaced the binary spacer chain with a compact hybrid chain (`494 pt` blocks + `15 × 18 pt` tiles) accounting for macOS menu bar item padding so icons stay completely hidden across MacBook notch, 1080p external, and ultrawide displays without MenuBarAgent throttling or peeking icons.
+- **Hidden Bar Hover Stability:** Added smooth hover-reveal/collapse debouncing (`80 ms` open / `180 ms` close), suppressed accidental hover reopen right after clicking the toggle to collapse, and ensured pending settle timers cancel cleanly on rapid state toggles or disable.
+- **Settings Version Display:** Settings sidebar now reads the active bundle version dynamically (`3.0.1`).
+
 ## [3.0.0] - Initial Public Release
 ### Added
 - **5-Tab Notch UI:** Home (`⌘1`), Study (`⌘2`), Audio (`⌘3`), Pomodoro (`⌘4`), and Apple Calendar (`⌘5`) with spring transitions.
