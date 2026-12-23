@@ -2,6 +2,10 @@
 
 Notable releases of **FocusNotch** for macOS (Apple Silicon, macOS 14+).
 
+## [3.0.2] - 2026-12-23
+### Fixed
+- **Hidden Bar (macOS 26/27 MenuBarAgent):** Switched collapsed hiding on MacBook displays to a single permanent `494 pt` anchor spacer (and compact `494 pt`-only blocks on 16-inch / external displays, with classic `10,000 pt` on macOS 14/15). Eliminates macOS 27 `MenuBarAgent` item throttling so 100% of icons left of `<` stay hidden and macOS 27's `«` overflow chevron no longer appears while collapsed.
+
 ## [3.0.1] - 2026-12-23
 ### Fixed
 - **Hidden Bar (Multi-Monitor & macOS 27):** Replaced the binary spacer chain with a compact hybrid chain (`494 pt` blocks + `15 × 18 pt` tiles) accounting for macOS menu bar item padding so icons stay completely hidden across MacBook notch, 1080p external, and ultrawide displays without MenuBarAgent throttling or peeking icons.
