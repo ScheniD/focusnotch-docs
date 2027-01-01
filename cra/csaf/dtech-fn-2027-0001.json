@@ -1,0 +1,182 @@
+{
+  "document": {
+    "acknowledgments": [
+      {
+        "organization": "D-Tech Solutions PSIRT",
+        "summary": "Proactive baseline VEX assessment for FocusNotch v3.0.3 bundled native libraries."
+      }
+    ],
+    "category": "csaf_vex",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Disclosure is not limited.",
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "en",
+    "notes": [
+      {
+        "category": "summary",
+        "text": "This OASIS CSAF 2.0 VEX document provides machine-readable exploitability statements for notable historical CVEs in upstream C libraries (OpenSSL 3 and MIT Kerberos 5) whose transitive shared libraries are bundled inside FocusNotch.app/Contents/Frameworks/ solely to support optional local loopback PostgreSQL persistence via libpq.",
+        "title": "Summary"
+      },
+      {
+        "category": "general",
+        "text": "Published in accordance with EU Cyber Resilience Act (Regulation (EU) 2024/2847) and BSI TR-03183-3.",
+        "title": "Regulatory Context"
+      }
+    ],
+    "publisher": {
+      "category": "vendor",
+      "contact_details": "dominiksi@dtechsolutions.eu",
+      "issuing_authority": "D-Tech Solutions PSIRT",
+      "name": "D-Tech Solutions",
+      "namespace": "https://focusnotch.dev"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "Canonical CSAF 2.0 VEX document",
+        "url": "https://focusnotch.dev/csaf/v2/white/2027/dtech-fn-2027-0001.json"
+      },
+      {
+        "category": "external",
+        "summary": "FocusNotch CRA & Security Transparency Portal",
+        "url": "https://focusnotch.dev/security"
+      },
+      {
+        "category": "external",
+        "summary": "FocusNotch v3.0.3 CycloneDX 1.6 SBOM",
+        "url": "https://github.com/ScheniD/focusnotch-docs/releases/download/v3.0.3/FocusNotch-3.0.3-sbom.cdx.json"
+      }
+    ],
+    "title": "FocusNotch v3.0.3 — Baseline VEX Assessment for Bundled OpenSSL 3 & MIT Kerberos 5 Libraries",
+    "tracking": {
+      "current_release_date": "2027-01-01T14:00:00Z",
+      "generator": {
+        "date": "2027-01-01T14:00:00Z",
+        "engine": {
+          "name": "D-Tech Solutions CRA Pipeline",
+          "version": "1.0.0"
+        }
+      },
+      "id": "DTECH-FN-2027-0001",
+      "initial_release_date": "2027-01-01T14:00:00Z",
+      "revision_history": [
+        {
+          "date": "2027-01-01T14:00:00Z",
+          "number": "1.0.0",
+          "summary": "Initial baseline VEX publication for FocusNotch v3.0.3."
+        }
+      ],
+      "status": "final",
+      "version": "1.0.0"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "category": "vendor",
+        "name": "D-Tech Solutions",
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "FocusNotch",
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "3.0.3",
+                "product": {
+                  "name": "FocusNotch 3.0.3 (macOS Apple Silicon)",
+                  "product_id": "FOCUSNOTCH-3.0.3-ARM64",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:dtechsolutions:focusnotch:3.0.3:*:*:*:*:macos:*:*",
+                    "purl": "pkg:github/ScheniD/focusnotch-docs@3.0.3"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2024-5535",
+      "cwe": {
+        "id": "CWE-126",
+        "name": "Buffer Over-read"
+      },
+      "flags": [
+        {
+          "date": "2027-01-01T14:00:00Z",
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "FOCUSNOTCH-3.0.3-ARM64"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "OpenSSL SSL_select_next_proto buffer overread when called with an empty supported client protocols buffer (fixed in OpenSSL 3.3.2+). FocusNotch 3.0.3 bundles OpenSSL 3.6.3 (libssl.3.dylib, libcrypto.3.dylib) strictly as a transitive dependency of local loopback libpq 18.6 and uses Apple's native URLSession for all outbound HTTPS traffic.",
+          "title": "VEX Assessment"
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "FOCUSNOTCH-3.0.3-ARM64"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "Not affected: FocusNotch 3.0.3 ships OpenSSL 3.6.3 (remediated upstream) and never calls SSL_select_next_proto or accepts remote TLS client connections.",
+          "product_ids": [
+            "FOCUSNOTCH-3.0.3-ARM64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2024-37371",
+      "cwe": {
+        "id": "CWE-125",
+        "name": "Out-of-bounds Read"
+      },
+      "flags": [
+        {
+          "date": "2027-01-01T14:00:00Z",
+          "label": "inline_mitigations_already_exist",
+          "product_ids": [
+            "FOCUSNOTCH-3.0.3-ARM64"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "MIT Kerberos 5 (krb5 < 1.21.3) out-of-bounds read during GSS message token handling. FocusNotch 3.0.3 bundles krb5 1.22.2 (remediated upstream) and additionally enforces strict loopback/local-socket-only PostgreSQL URLs via StudyAndScreenTimeManager.isLocalLoopbackPostgresURL, preventing remote GSSAPI/Kerberos network exposure.",
+          "title": "VEX Assessment"
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "FOCUSNOTCH-3.0.3-ARM64"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "Not affected: FocusNotch 3.0.3 ships krb5 1.22.2 and blocks all non-loopback PostgreSQL connections.",
+          "product_ids": [
+            "FOCUSNOTCH-3.0.3-ARM64"
+          ]
+        }
+      ]
+    }
+  ]
+}

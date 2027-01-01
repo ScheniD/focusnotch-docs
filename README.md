@@ -21,7 +21,7 @@ brew install --cask schenid/tap/focusnotch
 ```
 
 ### Option 2: Direct DMG Download
-1. Download the signed and Apple-notarized `FocusNotch-3.0.2-AppleSilicon.dmg` from [focusnotch.dev](https://focusnotch.dev) or the [Releases](https://github.com/ScheniD/focusnotch-docs/releases) tab.
+1. Download the signed and Apple-notarized `FocusNotch-3.0.3-AppleSilicon.dmg` (plus its CycloneDX 1.6 SBOM and `SHA512SUMS.txt`) from [focusnotch.dev](https://focusnotch.dev) or the [Releases](https://github.com/ScheniD/focusnotch-docs/releases) tab.
 2. Open the DMG and drag **FocusNotch** into **Applications**.
 3. Launch **FocusNotch**. On first start, a short welcome guide walks through the hover trigger, shortcuts, and optional macOS permissions.
 
@@ -51,6 +51,16 @@ FocusNotch keeps your data local on your Mac, with no user accounts, no cloud sy
 
 See the full outbound network list in [PRIVACY.md](./PRIVACY.md).
 
+## EU Cyber Resilience Act (CRA) & BSI TR-03183 Transparency
+
+FocusNotch is a live public **EU CRA (Regulation (EU) 2024/2847) & BSI TR-03183** reference showcase by D-Tech Solutions (Default Category · Conformity Assessment Module A · Support guaranteed until at least **2031-12-31**):
+
+- **Security Portal:** [focusnotch.dev/security](https://focusnotch.dev/security)
+- **Vulnerability Disclosure (BSI TR-03183-3):** [SECURITY.md](./SECURITY.md) · [`/.well-known/security.txt`](https://focusnotch.dev/.well-known/security.txt) · [OASIS CSAF 2.0 / VEX](./cra/csaf/README.md)
+- **SBOMs (BSI TR-03183-2 v2.1.0, CycloneDX 1.6 + SHA-512):** Attached to every [GitHub Release](https://github.com/ScheniD/focusnotch-docs/releases)
+- **Threat Model & Technical File (BSI TR-03183-1 / CRA Annex VII):** [STRIDE Threat Model](./cra/THREAT-MODEL.md) · [CRA Technical File Blueprint](./cra/TECHNICAL-FILE.md) · [24h ENISA SRP Playbook](./cra/ENISA-SRP-24h-Playbook.md)
+- **B2B Executive Summary & Reusable Starter Template:** [Executive Summary (DE)](./cra/EXECUTIVE-SUMMARY-CRA-SHOWCASE.md) · [ScheniD/cra-bsi-tr03183-starter](https://github.com/ScheniD/cra-bsi-tr03183-starter)
+
 ## Pro License Activation
 
 - FocusNotch Free is free forever (no trial wall, no account required) and includes multi-monitor support, Hidden Bar, OCR Shot, Caffeine, Study Mode, Audio Controls, and Pomodoro.
@@ -63,4 +73,4 @@ See the full outbound network list in [PRIVACY.md](./PRIVACY.md).
 - Send quick ideas from [focusnotch.dev/#feedback](https://focusnotch.dev/#feedback).
 - Or open an issue in the **[Issues](https://github.com/ScheniD/focusnotch-docs/issues)** tab (include your macOS version, display setup, and steps to reproduce).
 
-© 2026 D-Tech Solutions · [focusnotch.dev](https://focusnotch.dev)
+© 2026–2027 D-Tech Solutions · [focusnotch.dev](https://focusnotch.dev)
