@@ -6,13 +6,13 @@
       "summary": "Public TLP:WHITE CSAF 2.0 security advisories and VEX statements for FocusNotch (D-Tech Solutions)."
     }
   ],
-  "last_updated": "2027-01-01T15:18:39Z",
+  "last_updated": "2027-01-01T19:24:45Z",
   "list_on_CSAF_aggregators": false,
   "metadata_version": "2.0",
   "mirror_on_CSAF_aggregators": false,
   "public_openpgp_keys": [
     {
-      "fingerprint": "CB097A9B4E50B30B8FBE38832396E070DD7DA22B",
+      "fingerprint": "844534697464B241636583A29085367C84FBAA5D",
       "url": "https://focusnotch.dev/.well-known/pgp-key.asc"
     }
   ],
