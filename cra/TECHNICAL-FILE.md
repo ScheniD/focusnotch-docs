@@ -4,7 +4,7 @@
 **Supporting Technical Guidelines:** BSI TR-03183-1, BSI TR-03183-2 (v2.1.0), BSI TR-03183-3  
 **Manufacturer:** Dominik Schenitzki · D-Tech Solutions · Eiserne Hand 31 · 60318 Frankfurt am Main · Germany  
 **Product:** FocusNotch (macOS Desktop Application, Bundle ID `com.dominik.focusnotch`)  
-**Product Version Covered:** v3.0.x (Baseline: `v3.0.3`, Build `403`, macOS 14.0+ Apple Silicon `arm64`)  
+**Product Version Covered:** v3.0.x (Current Release: `v3.0.4`, Build `404`, macOS 14.0+ Apple Silicon `arm64`)  
 **Retention Period:** Minimum **10 years** from placing on the market (Art. 13(13) CRA)  
 **Status:** Living Technical File — Readiness Baseline (Art. 14 active since 2026-09-11; full conformity mandatory 2027-12-11)
 
@@ -12,7 +12,7 @@
 
 ## 1. General Description of the Product (CRA Annex VII, Section 1)
 
-- **Product Name & Identifiers:** FocusNotch (`com.dominik.focusnotch`), PURL `pkg:github/ScheniD/focusnotch-docs@3.0.3`, CPE `cpe:2.3:a:dtechsolutions:focusnotch:3.0.3:*:*:*:*:macos:*:*`.
+- **Product Name & Identifiers:** FocusNotch (`com.dominik.focusnotch`), PURL `pkg:github/ScheniD/focusnotch-docs@3.0.4`, CPE `cpe:2.3:a:dtechsolutions:focusnotch:3.0.4:*:*:*:*:macos:*:*`.
 - **Intended Purpose:** Native macOS menu-bar/notch productivity hub providing 100% local study time tracking, media playback controls (Spotify, Apple Music, browser media), Pomodoro timer with procedural offline `AVAudioEngine` focus sounds, Apple Calendar agenda (`EventKit`), on-device Apple Vision OCR screenshots, Caffeine keep-awake, and Hidden Bar menu bar management.
 - **Commercial Model:** Freemium commercial software distributed in the EU market via `https://focusnotch.dev`, GitHub Releases (`ScheniD/focusnotch-docs`), and Homebrew Cask (`schenid/tap/focusnotch`). Pro upgrade (€9.99 one-time) processed via Polar.sh (Merchant of Record).
 - **CRA Risk Classification:** **Default Category** (Product with Digital Elements not listed in Annex III Important Products Class I/II or Annex IV Critical Products).
@@ -23,7 +23,7 @@
 
 ## 2. Design, Architecture & Development Lifecycle (CRA Annex VII, Section 2)
 
-- **Architecture:** Single native Swift 5.9 / SwiftUI / AppKit executable (`Contents/MacOS/FocusNotch`), one isolated signed helper (`Contents/Helpers/mediaremote_daemon`), and 8 transitive Mach-O C shared libraries (`libpq 18.6`, `openssl@3 3.6.3`, `krb5 1.22.2`) bundled in `Contents/Frameworks/` with rewritten `@executable_path/../Frameworks/` install names.
+- **Architecture:** Single native Swift 5.9 / SwiftUI / AppKit executable (`Contents/MacOS/FocusNotch`), one isolated signed helper (`Contents/Helpers/mediaremote_daemon`), and 8 transitive Mach-O C shared libraries (`libpq 19.0`, `openssl@4 4.1.1`, `krb5 1.22.5`) bundled in `Contents/Frameworks/` with rewritten `@executable_path/../Frameworks/` install names.
 - **Build & Code Integrity Pipeline:**
   - Single-source versioning via `VERSION` (`build_app.sh` + `build_dmg.sh`).
   - Developer ID Application code signing (`74T82RW9AF`) with Apple Hardened Runtime (`--options runtime --timestamp`) and strict Library Validation.
@@ -98,8 +98,8 @@ Verification evidence is generated per build/release and archived for 10 years:
 ## 7. SBOM Reference (CRA Annex VII, Section 7)
 
 - **Generator:** `scripts/generate_sbom.py` (deterministic build-time inspection of `FocusNotch.app` + `otool -L` + Homebrew formula metadata + optional `swift package generate-sbom` merge).
-- **Published Release SBOM (v3.0.3):** `https://github.com/ScheniD/focusnotch-docs/releases/download/v3.0.3/FocusNotch-3.0.3-sbom.cdx.json`
-- **SHA-512 Integrity Manifest:** `https://github.com/ScheniD/focusnotch-docs/releases/download/v3.0.3/FocusNotch-3.0.3-SHA512SUMS.txt`
+- **Published Release SBOM (v3.0.4):** `https://github.com/ScheniD/focusnotch-docs/releases/download/v3.0.4/FocusNotch-3.0.4-sbom.cdx.json`
+- **SHA-512 Integrity Manifest:** `https://github.com/ScheniD/focusnotch-docs/releases/download/v3.0.4/FocusNotch-3.0.4-SHA512SUMS.txt`
 
 ---
 

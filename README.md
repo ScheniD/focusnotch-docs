@@ -21,7 +21,7 @@ brew install --cask schenid/tap/focusnotch
 ```
 
 ### Option 2: Direct DMG Download
-1. Download the signed and Apple-notarized `FocusNotch-3.0.3-AppleSilicon.dmg` (plus its CycloneDX 1.6 SBOM and `SHA512SUMS.txt`) from [focusnotch.dev](https://focusnotch.dev) or the [Releases](https://github.com/ScheniD/focusnotch-docs/releases) tab.
+1. Download the signed and Apple-notarized `FocusNotch-3.0.4-AppleSilicon.dmg` (plus its CycloneDX 1.6 SBOM and `SHA512SUMS.txt`) from [focusnotch.dev](https://focusnotch.dev) or the [Releases](https://github.com/ScheniD/focusnotch-docs/releases) tab.
 2. Open the DMG and drag **FocusNotch** into **Applications**.
 3. Launch **FocusNotch**. On first start, a short welcome guide walks through the hover trigger, shortcuts, and optional macOS permissions.
 

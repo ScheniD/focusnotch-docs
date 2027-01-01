@@ -6,11 +6,16 @@
       "summary": "Public TLP:WHITE CSAF 2.0 security advisories and VEX statements for FocusNotch (D-Tech Solutions)."
     }
   ],
-  "last_updated": "2027-01-01T14:00:00Z",
+  "last_updated": "2027-01-01T15:18:39Z",
   "list_on_CSAF_aggregators": false,
   "metadata_version": "2.0",
   "mirror_on_CSAF_aggregators": false,
-  "public_openpgp_keys": [],
+  "public_openpgp_keys": [
+    {
+      "fingerprint": "CB097A9B4E50B30B8FBE38832396E070DD7DA22B",
+      "url": "https://focusnotch.dev/.well-known/pgp-key.asc"
+    }
+  ],
   "publisher": {
     "category": "vendor",
     "contact_details": "Email: dominiksi@dtechsolutions.eu | Web: https://focusnotch.dev/security | Address: D-Tech Solutions, Eiserne Hand 31, 60318 Frankfurt am Main, Germany",

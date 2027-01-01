@@ -1,0 +1,293 @@
+{
+  "document": {
+    "acknowledgments": [
+      {
+        "organization": "D-Tech Solutions PSIRT",
+        "summary": "Security update & VEX triage triggered by automated BSI TR-03183-2 CycloneDX 1.6 SBOM + Anchore Grype CPE scanning."
+      }
+    ],
+    "category": "csaf_vex",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Disclosure is not limited.",
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "en",
+    "notes": [
+      {
+        "category": "summary",
+        "text": "FocusNotch v3.0.4 upgrades all bundled native libraries in Contents/Frameworks/ to libpq 19.0, openssl@4 4.1.1, and krb5 1.22.5, eliminating all Critical and prior High upstream CVEs flagged in v3.0.3 (e.g. CVE-2026-75803, CVE-2026-116325). This CSAF 2.0 VEX document also provides machine-readable exploitability statements for the remaining 3 upstream CPE matches on v3.0.4.",
+        "title": "Summary"
+      },
+      {
+        "category": "general",
+        "text": "Published in accordance with Regulation (EU) 2024/2847 (Cyber Resilience Act) and BSI TR-03183-3.",
+        "title": "Regulatory Context"
+      }
+    ],
+    "publisher": {
+      "category": "vendor",
+      "contact_details": "dominiksi@dtechsolutions.eu",
+      "issuing_authority": "D-Tech Solutions PSIRT",
+      "name": "D-Tech Solutions",
+      "namespace": "https://focusnotch.dev"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "Canonical CSAF 2.0 VEX advisory for FocusNotch v3.0.4",
+        "url": "https://focusnotch.dev/csaf/v2/white/2027/dtech-fn-2027-0002.json"
+      },
+      {
+        "category": "external",
+        "summary": "FocusNotch CRA & Security Portal",
+        "url": "https://focusnotch.dev/security"
+      },
+      {
+        "category": "external",
+        "summary": "FocusNotch v3.0.4 CycloneDX 1.6 SBOM",
+        "url": "https://github.com/ScheniD/focusnotch-docs/releases/download/v3.0.4/FocusNotch-3.0.4-sbom.cdx.json"
+      }
+    ],
+    "title": "FocusNotch v3.0.4 — Security Upgrade (libpq 19.0, OpenSSL 4.1.1, krb5 1.22.5) & Remaining CPE VEX Triage",
+    "tracking": {
+      "current_release_date": "2027-01-01T15:25:00Z",
+      "generator": {
+        "date": "2027-01-01T15:25:00Z",
+        "engine": {
+          "name": "D-Tech Solutions CRA Pipeline",
+          "version": "1.0.0"
+        }
+      },
+      "id": "DTECH-FN-2027-0002",
+      "initial_release_date": "2027-01-01T15:25:00Z",
+      "revision_history": [
+        {
+          "date": "2027-01-01T15:25:00Z",
+          "number": "1.0.0",
+          "summary": "Initial VEX advisory for FocusNotch v3.0.4 security update."
+        }
+      ],
+      "status": "final",
+      "version": "1.0.0"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "category": "vendor",
+        "name": "D-Tech Solutions",
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "FocusNotch",
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "3.0.3",
+                "product": {
+                  "name": "FocusNotch 3.0.3 (macOS Apple Silicon)",
+                  "product_id": "FOCUSNOTCH-3.0.3-ARM64",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:dtechsolutions:focusnotch:3.0.3:*:*:*:*:macos:*:*",
+                    "purl": "pkg:github/ScheniD/focusnotch-docs@3.0.3"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "3.0.4",
+                "product": {
+                  "name": "FocusNotch 3.0.4 (macOS Apple Silicon)",
+                  "product_id": "FOCUSNOTCH-3.0.4-ARM64",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:dtechsolutions:focusnotch:3.0.4:*:*:*:*:macos:*:*",
+                    "purl": "pkg:github/ScheniD/focusnotch-docs@3.0.4"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-75803",
+      "notes": [
+        {
+          "category": "description",
+          "text": "Upstream OpenSSL 3.6.3 vulnerability detected in FocusNotch v3.0.3 bundled libssl/libcrypto. Remediated in v3.0.4 by upgrading bundled OpenSSL to 4.1.1 (via libpq 19.0). Note that FocusNotch uses Apple's native URLSession for all outbound HTTPS and restricts libpq strictly to local loopback.",
+          "title": "Remediation Summary"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "FOCUSNOTCH-3.0.4-ARM64"
+        ],
+        "known_not_affected": [
+          "FOCUSNOTCH-3.0.3-ARM64"
+        ]
+      },
+      "flags": [
+        {
+          "date": "2027-01-01T15:25:00Z",
+          "label": "inline_mitigations_already_exist",
+          "product_ids": [
+            "FOCUSNOTCH-3.0.3-ARM64"
+          ]
+        }
+      ],
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Upgrade to FocusNotch v3.0.4 (bundles openssl@4 4.1.1 and libpq 19.0).",
+          "product_ids": [
+            "FOCUSNOTCH-3.0.3-ARM64"
+          ],
+          "url": "https://github.com/ScheniD/focusnotch-docs/releases/tag/v3.0.4"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-116325",
+      "notes": [
+        {
+          "category": "description",
+          "text": "Upstream PostgreSQL 18.6 vulnerability flagged against bundled libpq 18.6 in FocusNotch v3.0.3. Remediated in v3.0.4 by upgrading bundled libpq to 19.0; remote database URLs were already blocked by StudyAndScreenTimeManager.isLocalLoopbackPostgresURL.",
+          "title": "Remediation Summary"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "FOCUSNOTCH-3.0.4-ARM64"
+        ],
+        "known_not_affected": [
+          "FOCUSNOTCH-3.0.3-ARM64"
+        ]
+      },
+      "flags": [
+        {
+          "date": "2027-01-01T15:25:00Z",
+          "label": "inline_mitigations_already_exist",
+          "product_ids": [
+            "FOCUSNOTCH-3.0.3-ARM64"
+          ]
+        }
+      ],
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Upgrade to FocusNotch v3.0.4 (bundles libpq 19.0).",
+          "product_ids": [
+            "FOCUSNOTCH-3.0.3-ARM64"
+          ],
+          "url": "https://github.com/ScheniD/focusnotch-docs/releases/tag/v3.0.4"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-120664",
+      "flags": [
+        {
+          "date": "2027-01-01T15:25:00Z",
+          "label": "inline_mitigations_already_exist",
+          "product_ids": [
+            "FOCUSNOTCH-3.0.4-ARM64"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Upstream OpenSSL 4.1.1 issue (fixed upstream in 4.1.2; awaiting Homebrew bottle bump). FocusNotch v3.0.4 is not exposed over any network because openssl@4 is only transitively linked by libpq, all remote PostgreSQL hosts and service overrides are blocked (loopback/Unix socket only), and all outbound HTTPS uses Apple's native URLSession.",
+          "title": "VEX Assessment"
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "FOCUSNOTCH-3.0.4-ARM64"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "Not affected in FocusNotch v3.0.4: OpenSSL is never exposed to untrusted network traffic; will be bumped to 4.1.2+ as soon as the Homebrew bottle ships.",
+          "product_ids": [
+            "FOCUSNOTCH-3.0.4-ARM64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2007-3149",
+      "flags": [
+        {
+          "date": "2027-01-01T15:25:00Z",
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "FOCUSNOTCH-3.0.4-ARM64"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Legacy CPE over-match for MIT Kerberos 5 (krb5 1.22.5). FocusNotch runs exclusively as a local macOS user application without any Kerberos KDC/server daemon and blocks all remote PostgreSQL connections.",
+          "title": "VEX Assessment"
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "FOCUSNOTCH-3.0.4-ARM64"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "Not affected: CPE false positive; affected server code is neither present nor reachable.",
+          "product_ids": [
+            "FOCUSNOTCH-3.0.4-ARM64"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2017-8806",
+      "flags": [
+        {
+          "date": "2027-01-01T15:25:00Z",
+          "label": "component_not_present",
+          "product_ids": [
+            "FOCUSNOTCH-3.0.4-ARM64"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "PostgreSQL CPE over-match against libpq 19.0 client library. FocusNotch does not bundle or execute the PostgreSQL server daemon; only the local loopback client library libpq.5.dylib is present.",
+          "title": "VEX Assessment"
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "FOCUSNOTCH-3.0.4-ARM64"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "Not affected: PostgreSQL server component is not shipped in FocusNotch.",
+          "product_ids": [
+            "FOCUSNOTCH-3.0.4-ARM64"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -8,6 +8,7 @@ FocusNotch publishes machine-readable security advisories and **VEX (Vulnerabili
 - **TLP:WHITE Directory:** `https://focusnotch.dev/csaf/v2/white/`
   - `index.txt` — machine-readable list of all advisories
   - `changes.csv` — chronological change feed for automated CSAF downloaders
+  - `2027/dtech-fn-2027-0002.json` — **v3.0.4 security upgrade & VEX triage** (`libpq 19.0`, `openssl@4 4.1.1`, `krb5 1.22.5` — 0 Critical CVEs)
   - `2027/dtech-fn-2027-0001.json` — baseline VEX assessment for FocusNotch v3.0.3 bundled libraries (`openssl@3` 3.6.3, `krb5` 1.22.2)
 
 ## Why VEX Matters for FocusNotch (and B2B Customers)
