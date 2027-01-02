@@ -3,7 +3,7 @@
 **Gültig ab:** 11. September 2026 (Art. 14 Verordnung (EU) 2024/2847 — Cyber Resilience Act, CRA)  
 **Bezug:** BSI TR-03183-3 (Schwachstellenmeldungen und Benachrichtigungen)  
 **Hersteller:** Dominik Schenitzki · D-Tech Solutions · Eiserne Hand 31 · 60318 Frankfurt am Main  
-**PSIRT-Kontakt:** `dominiksi@dtechsolutions.eu` · Tel.: `+49 151 64020000`  
+**PSIRT-Kontakt:** `dominiksi@dtechsolutions.eu`  
 **Produkt:** FocusNotch (`com.dominik.focusnotch`, macOS 14+ Apple Silicon, Default-Kategorie / Modul A)
 
 ---
@@ -65,7 +65,7 @@ Alle Meldungen erfolgen zentral über die **ENISA Single Reporting Platform (SRP
 ```text
 [CRA Art. 14 — Early Warning (24h)]
 Manufacturer:        D-Tech Solutions (Dominik Schenitzki), Eiserne Hand 31, 60318 Frankfurt am Main, Germany
-Contact (PSIRT):     dominiksi@dtechsolutions.eu | +49 151 64020000
+Contact (PSIRT):     dominiksi@dtechsolutions.eu
 Coordinator CSIRT:   BSI / CERT-Bund (Germany)
 Product:             FocusNotch (macOS Desktop Application, Bundle ID: com.dominik.focusnotch)
 CRA Category:        Default (Product with Digital Elements, Module A)
