@@ -2,6 +2,11 @@
 
 Notable releases of **FocusNotch** for macOS (Apple Silicon, macOS 14+).
 
+## [3.0.5] — 2027-01-02
+
+### Added
+- **Pomodoro Completion Chimes:** Built-in, subtle synthesized stereo PCM chimes when a Focus session completes (`F4 → A4 → C5`) and when a Break ends (`C5 → G4 → E5`), generated 100% locally with zero external audio assets.
+
 ## [3.0.4] - 2027-01-01
 
 ### Security & EU CRA / BSI TR-03183 Compliance
