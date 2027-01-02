@@ -73,4 +73,9 @@ FocusNotch is a live public **EU CRA (Regulation (EU) 2024/2847) & BSI TR-03183*
 - Send quick ideas from [focusnotch.dev/#feedback](https://focusnotch.dev/#feedback).
 - Or open an issue in the **[Issues](https://github.com/ScheniD/focusnotch-docs/issues)** tab (include your macOS version, display setup, and steps to reproduce).
 
+## License
+
+- **Repository Documentation & Compliance Artifacts (`focusnotch-docs`):** All Markdown documentation, CycloneDX SBOM examples, CSAF/VEX advisories, and compliance templates in this repository are licensed under the [MIT License](./LICENSE).
+- **FocusNotch macOS Application Binary (`FocusNotch.app` / `.dmg`):** Proprietary Freemium software © 2026–2027 D-Tech Solutions (not open-source; distributed as signed & Apple-notarized binaries via [focusnotch.dev](https://focusnotch.dev) and GitHub Releases).
+
 © 2026–2027 D-Tech Solutions · [focusnotch.dev](https://focusnotch.dev)
